@@ -1,0 +1,6 @@
+Quick Notes
+
+- TODO: Add more tests
+- TODO: Improve documentation
+- BUG: Fix path traversal edge case
+- NOTE: Remember to update README
